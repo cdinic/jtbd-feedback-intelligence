@@ -1,0 +1,18 @@
+[
+  {
+    "shorthand": "Export large review packages reliably",
+    "description": "Export projects with substantial comment history without waiting indefinitely or losing the ability to share work with clients.",
+    "quote": "it spins for a few minutes and then fails"
+  },
+  {
+    "shorthand": "Find mentions across open projects",
+    "description": "Locate direct mentions across active work so users can respond without manually checking every project.",
+    "quote": "I end up clicking through every board manually."
+  },
+  {
+    "shorthand": "Invite external reviewers without confusion",
+    "description": "Help external collaborators understand how to access and comment on shared work.",
+    "quote": "whether they need an account before they can comment"
+  }
+]
+

@@ -1,0 +1,18 @@
+[
+  {
+    "source_id": "fb_001",
+    "text": "When I try to export a project with lots of comments, it spins for a few minutes and then fails. I need to send the review package to a client today.",
+    "jtbd": "Export large review packages reliably"
+  },
+  {
+    "source_id": "fb_002",
+    "text": "I cannot tell where I was mentioned across all the open projects. I end up clicking through every board manually.",
+    "jtbd": "Find mentions across open projects"
+  },
+  {
+    "source_id": "fb_003",
+    "text": "External reviewers keep asking me whether they need an account before they can comment. The invite flow makes this unclear.",
+    "jtbd": "Invite external reviewers without confusion"
+  }
+]
+

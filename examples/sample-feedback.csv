@@ -1,0 +1,7 @@
+id,date,source,plan_tier,title,description
+fb_001,2026-04-01,In-app Feedback,Team,Export keeps failing,"When I try to export a project with lots of comments, it spins for a few minutes and then fails. I need to send the review package to a client today."
+fb_002,2026-04-03,NPS,Pro,Hard to find mentions,"I cannot tell where I was mentioned across all the open projects. I end up clicking through every board manually."
+fb_003,2026-04-04,Support Ticket,Enterprise,Guest access confusion,"External reviewers keep asking me whether they need an account before they can comment. The invite flow makes this unclear."
+fb_004,2026-04-07,In-app Feedback,Free,Notifications too noisy,"I get too many notifications for small changes, but I still need alerts when someone directly asks me for feedback."
+fb_005,2026-04-10,Research Interview,Team,Need status overview,"Before standup I want one place to see which review tasks are blocked, overdue, or waiting on a client."
+
